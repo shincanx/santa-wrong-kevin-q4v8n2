@@ -1,0 +1,24 @@
+[Subagent Task]
+Kamu BUILDER entry make.fun. Bangun entry di direktori baru, JANGAN submit, JANGAN create repo GitHub. Jangan sentuh direktori lama apa pun.
+
+BOUNTY: slug u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9, "Santa's Late Delivery Excuse", gratis, GitHub-backed, deadline 2026-12-21T23:05:00Z, gate teks 1-140 karakter.
+TEKS FINAL PERSIS (110 kar): Sorry I'm late; I delivered to the wrong Kevin again — there are forty of you and none of you label the house.
+Judul entry: "The Wrong Kevin Again"
+
+LANGKAH:
+1. Pilih rand6 acak BARU (bukan z008ma, bukan k7m2x9). Workdir: ~/workspace/makefun/santa-late-e3-<rand6> . Repo name: santa-wrong-kevin-<rand6>.
+2. Kit FRESH dari https://make.fun/c/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9/kit ke kitdir DI LUAR repo ~/workspace/makefun/kit-santa-late-e3-<rand6>/ . Exec minimal, semua output redirect ke /tmp file, tampilkan hanya echo OK.
+3. Init kit di workdir, output redirect penuh.
+4. Tulis main.py stdlib saja menulis teks final PERSIS ke os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"],"entry.txt") — jangan tempat lain, jangan makedirs.
+5. Tulis → uji MAKEFUN_OUTPUT_DIR=/tmp/<unik> verifikasi persis → EDIT revisi beneran → uji lagi.
+6. README.md 3 badge LIVE linked:
+[![make.fun · u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9](https://make.fun/badge/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9.svg)](https://make.fun/bounty/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9)
+[![rank](https://make.fun/badge/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9/shincanx/santa-wrong-kevin-<rand6>/rank.svg)](https://make.fun/bounty/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9)
+[![reward](https://make.fun/badge/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9/shincanx/santa-wrong-kevin-<rand6>/reward.svg)](https://make.fun/bounty/u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9)
+Plus judul+deskripsi make.fun.
+7. LICENSE MIT (kalau init sudah buat, biarkan).
+8. prompt.txt brief ini verbatim.
+9. Git add+commit semua file entry (bukan kitdir), output redirect, ambil SHA rev-parse.
+10. Jangan baca entry lama, jangan submit, jangan create repo.
+
+LAPOR: workdir, kitdir, repo name, commit SHA, hasil uji. Kalau kena flag, berhenti sentuh direktori itu, lapor direktori kena flag.
